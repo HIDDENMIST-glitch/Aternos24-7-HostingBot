@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "HIDDENMST.aternos.me:44765",
+    "port": 44765,
     "version": "",
     "try-creative": false
   },
